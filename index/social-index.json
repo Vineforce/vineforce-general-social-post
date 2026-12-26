@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:07:58.792Z",
+  "updatedAt": "2026-12-26T20:37:46.716Z",
   "posts": {
     "social-media-posts/2026/December/21-12-2026/post-content.md": {
       "file": "social-media-posts/2026/December/21-12-2026/post-content.md",
@@ -321,6 +321,76 @@
             "postId": "6b2ef74d6a8dfd2bf7f8617e",
             "mode": "direct",
             "postedAt": "2026-12-25T23:07:58.568Z",
+            "attempts": 1
+          },
+          "mastodon": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          }
+        }
+      }
+    },
+    "social-media-posts/2026/December/27-12-2026/post-content.md": {
+      "file": "social-media-posts/2026/December/27-12-2026/post-content.md",
+      "title": "Year-End .NET and Azure Housekeeping",
+      "headline": "Check these before your app surprises you in January.",
+      "category": "vineforce",
+      "subcategory": "engineering-tip",
+      "cta": "Run the checks",
+      "hashtags": [
+        "#Vineforce",
+        "#DotNet",
+        "#AzureCloud",
+        "#SoftwareEngineering"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/Vineforce/vineforce-general-social-post/main/social-media-posts/2026/December/27-12-2026/27-12-2026.png"
+      ],
+      "createdDate": "2026-12-24",
+      "publishMode": "direct",
+      "scheduledAt": "",
+      "targetAccounts": [
+        "PROJECT"
+      ],
+      "targetPlatforms": [
+        "linkedin",
+        "x",
+        "facebook",
+        "threads",
+        "bluesky",
+        "mastodon"
+      ],
+      "status": "partial",
+      "accounts": {
+        "DEFAULT": {
+          "linkedin": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "x": {
+            "status": "posted",
+            "postId": "6b302596b240e18b871a94ee",
+            "mode": "direct",
+            "postedAt": "2026-12-26T20:37:44.110Z",
+            "attempts": 1
+          },
+          "facebook": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "threads": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "bluesky": {
+            "status": "posted",
+            "postId": "6b3025989150bd720ad93d60",
+            "mode": "direct",
+            "postedAt": "2026-12-26T20:37:46.562Z",
             "attempts": 1
           },
           "mastodon": {
