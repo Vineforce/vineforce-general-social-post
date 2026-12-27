@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:37:46.716Z",
+  "updatedAt": "2026-12-27T18:42:11.118Z",
   "posts": {
     "social-media-posts/2026/December/21-12-2026/post-content.md": {
       "file": "social-media-posts/2026/December/21-12-2026/post-content.md",
@@ -391,6 +391,76 @@
             "postId": "6b3025989150bd720ad93d60",
             "mode": "direct",
             "postedAt": "2026-12-26T20:37:46.562Z",
+            "attempts": 1
+          },
+          "mastodon": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          }
+        }
+      }
+    },
+    "social-media-posts/2026/December/28-12-2026/post-content.md": {
+      "file": "social-media-posts/2026/December/28-12-2026/post-content.md",
+      "title": "How to Choose Time Tracking Software",
+      "headline": "Choosing time tracking software? Ask these five questions.",
+      "category": "vineforce-teams",
+      "subcategory": "buyer-guide",
+      "cta": "Book a demo",
+      "hashtags": [
+        "#VineforceTeams",
+        "#EmployeeTimeTracking",
+        "#SaaS",
+        "#HybridWorkTools"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/Vineforce/vineforce-general-social-post/main/social-media-posts/2026/December/28-12-2026/28-12-2026.png"
+      ],
+      "createdDate": "2026-12-24",
+      "publishMode": "direct",
+      "scheduledAt": "",
+      "targetAccounts": [
+        "PROJECT"
+      ],
+      "targetPlatforms": [
+        "linkedin",
+        "x",
+        "facebook",
+        "threads",
+        "bluesky",
+        "mastodon"
+      ],
+      "status": "partial",
+      "accounts": {
+        "DEFAULT": {
+          "linkedin": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "x": {
+            "status": "posted",
+            "postId": "6b315bff099bea9d0325fa5d",
+            "mode": "direct",
+            "postedAt": "2026-12-27T18:42:08.449Z",
+            "attempts": 1
+          },
+          "facebook": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "threads": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "bluesky": {
+            "status": "posted",
+            "postId": "6b315c00ff2c8162da7f80c8",
+            "mode": "direct",
+            "postedAt": "2026-12-27T18:42:11.002Z",
             "attempts": 1
           },
           "mastodon": {
