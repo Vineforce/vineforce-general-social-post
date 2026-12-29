@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:20:28.078Z",
+  "updatedAt": "2026-12-29T19:45:19.820Z",
   "posts": {
     "social-media-posts/2026/December/21-12-2026/post-content.md": {
       "file": "social-media-posts/2026/December/21-12-2026/post-content.md",
@@ -531,6 +531,76 @@
             "postId": "6b32d2999efd29bb473d7223",
             "mode": "direct",
             "postedAt": "2026-12-28T21:20:28.073Z",
+            "attempts": 1
+          },
+          "mastodon": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          }
+        }
+      }
+    },
+    "social-media-posts/2026/December/30-12-2026/post-content.md": {
+      "file": "social-media-posts/2026/December/30-12-2026/post-content.md",
+      "title": "Set Up Your January Projects Before Monday",
+      "headline": "Start January with a plan your team can actually see.",
+      "category": "vineforce-teams",
+      "subcategory": "planning",
+      "cta": "Plan January",
+      "hashtags": [
+        "#VineforceTeams",
+        "#TaskManagement",
+        "#TeamProductivity",
+        "#SaaS"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/Vineforce/vineforce-general-social-post/main/social-media-posts/2026/December/30-12-2026/30-12-2026.png"
+      ],
+      "createdDate": "2026-12-24",
+      "publishMode": "direct",
+      "scheduledAt": "",
+      "targetAccounts": [
+        "PROJECT"
+      ],
+      "targetPlatforms": [
+        "linkedin",
+        "x",
+        "facebook",
+        "threads",
+        "bluesky",
+        "mastodon"
+      ],
+      "status": "partial",
+      "accounts": {
+        "DEFAULT": {
+          "linkedin": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "x": {
+            "status": "posted",
+            "postId": "6b340dcb131484acae22d013",
+            "mode": "direct",
+            "postedAt": "2026-12-29T19:45:17.119Z",
+            "attempts": 1
+          },
+          "facebook": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "threads": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "bluesky": {
+            "status": "posted",
+            "postId": "6b340dcd83506ddadde48a01",
+            "mode": "direct",
+            "postedAt": "2026-12-29T19:45:19.813Z",
             "attempts": 1
           },
           "mastodon": {
