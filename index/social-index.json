@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:45:19.820Z",
+  "updatedAt": "2026-12-30T22:17:43.219Z",
   "posts": {
     "social-media-posts/2026/December/21-12-2026/post-content.md": {
       "file": "social-media-posts/2026/December/21-12-2026/post-content.md",
@@ -601,6 +601,75 @@
             "postId": "6b340dcd83506ddadde48a01",
             "mode": "direct",
             "postedAt": "2026-12-29T19:45:19.813Z",
+            "attempts": 1
+          },
+          "mastodon": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          }
+        }
+      }
+    },
+    "social-media-posts/2026/December/31-12-2026/post-content.md": {
+      "file": "social-media-posts/2026/December/31-12-2026/post-content.md",
+      "title": "New Year 2027 Greetings from Vineforce",
+      "headline": "Happy New Year 2027 from all of us at Vineforce",
+      "category": "festival",
+      "subcategory": "new-year",
+      "cta": "Here's to 2027",
+      "hashtags": [
+        "#HappyNewYear",
+        "#NewYear2027",
+        "#Vineforce"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/Vineforce/vineforce-general-social-post/main/social-media-posts/2026/December/31-12-2026/31-12-2026.png"
+      ],
+      "createdDate": "2026-12-24",
+      "publishMode": "direct",
+      "scheduledAt": "",
+      "targetAccounts": [
+        "PROJECT"
+      ],
+      "targetPlatforms": [
+        "linkedin",
+        "x",
+        "facebook",
+        "threads",
+        "bluesky",
+        "mastodon"
+      ],
+      "status": "partial",
+      "accounts": {
+        "DEFAULT": {
+          "linkedin": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "x": {
+            "status": "posted",
+            "postId": "6b3583046fcef7f14c35698c",
+            "mode": "direct",
+            "postedAt": "2026-12-30T22:17:41.658Z",
+            "attempts": 1
+          },
+          "facebook": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "threads": {
+            "status": "pending",
+            "attempts": 0,
+            "error": "Profile not connected in Buffer"
+          },
+          "bluesky": {
+            "status": "posted",
+            "postId": "6b358306efeef029ca4a386b",
+            "mode": "direct",
+            "postedAt": "2026-12-30T22:17:43.216Z",
             "attempts": 1
           },
           "mastodon": {
